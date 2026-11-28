@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hookstash"
+version = "1.0.0"
+description = "Zero-dependency CLI tool to capture, verify, inspect, and replay incoming HTTP webhooks locally using SQLite."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "hookstash contributors" },
+]
+keywords = ["webhooks", "http", "cli", "sqlite", "hmac", "debugging", "testing"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP :: HTTP Servers",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.scripts]
+hookstash = "hookstash.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

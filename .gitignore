@@ -1,0 +1,23 @@
+# Python bytecode and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments and local configuration
+.venv/
+venv/
+.env
+
+# SQLite databases and WAL journal files
+*.db
+*.db-wal
+*.db-shm
+
+# Test and coverage caches
+.pytest_cache/
+.coverage
+htmlcov/
