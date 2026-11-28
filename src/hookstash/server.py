@@ -125,6 +125,11 @@ def format_webhook_row(record: WebhookRecord) -> str:
     )
 
 
+def format_table_header() -> str:
+    """Return the aligned terminal table header and separator rule."""
+    return f"{_TABLE_HEADER}\n{_TABLE_RULE}"
+
+
 def format_startup_banner(server: WebhookHTTPServer) -> str:
     """Build the startup banner and table header for the listener."""
     host, port = server.server_address[:2]
@@ -141,8 +146,7 @@ def format_startup_banner(server: WebhookHTTPServer) -> str:
         f"Database: {server.storage.db_path}",
         f"Signature verification: {sig_mode}",
         "",
-        _TABLE_HEADER,
-        _TABLE_RULE,
+        format_table_header(),
     ]
     return "\n".join(lines)
 
