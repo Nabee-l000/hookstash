@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "hookstash"
 version = "1.0.0"
 description = "Zero-dependency CLI tool to capture, verify, inspect, and replay incoming HTTP webhooks locally using SQLite."
+readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [
