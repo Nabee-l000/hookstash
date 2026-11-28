@@ -1,5 +1,7 @@
 # hookstash
 
+[![Tests](https://github.com/Nabee-l000/hookstash/actions/workflows/tests.yml/badge.svg)](https://github.com/Nabee-l000/hookstash/actions/workflows/tests.yml)
+
 **Capture, verify, inspect, and replay incoming HTTP webhooks locally using SQLite — with zero external runtime dependencies.**
 
 `hookstash` is a lightweight Python 3.10+ CLI tool built entirely on the Python standard library. It listens for incoming webhooks on localhost, verifies HMAC-SHA256 signatures, persists exact headers and raw payload bytes in SQLite (WAL mode), and lets you inspect or replay any captured delivery against your local app as many times as you need.
